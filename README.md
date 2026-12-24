@@ -66,6 +66,7 @@ This list started from [awesome-rubiks-cube](https://github.com/nirajpandkar/awe
 - [CubingTime](https://cubingtime.com/timer) - Online speedcubing timer with contest features.
 - [qqTimer](https://qqtimer.net/) - Lightweight keyboard-driven browser timer.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - Online cube timer with a performance graph.
+- [ZKT Timer](https://zktimer.app/) - Browser timer with an algorithm trainer, smart cube input, and live rooms.
 
 ## Solvers
 
