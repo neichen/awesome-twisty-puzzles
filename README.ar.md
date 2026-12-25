@@ -86,6 +86,7 @@
 
 ## مكتبات البرمجيات
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - مكتبة TypeScript تتحقق مما إذا كانت حالات ملصقات مكعبات 2×2 و3×3 و4×4 قابلة للحل فيزيائيًا.
 - [cubing.js](https://js.cubing.net/cubing/) - مكتبة JavaScript لهندسة الألغاز وترميز الخوارزميات والخلط وعارض `<twisty-player>`. المصدر: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - برنامج الحلّ العام لـ Tomas Rokicki لمكعبات NxN الكبيرة.
 - [min2phase](https://github.com/cs0x7f/min2phase) - تنفيذ محسّن لخوارزمية المرحلتين لـ Kociemba، تستخدمه عدة مؤقّتات وبرامج خلط.

@@ -86,6 +86,7 @@
 
 ## ソフトウェアライブラリ
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - 2×2、3×3、4×4キューブのステッカー状態が物理的に解けるかを検証するTypeScriptライブラリ。
 - [cubing.js](https://js.cubing.net/cubing/) - パズルの幾何、アルゴリズム表記、スクランブル、`<twisty-player>` ビューア向けの JavaScript ライブラリです。 ソース：[cubing/cubing.js](https://github.com/cubing/cubing.js)。
 - [gullicube](https://github.com/rokicki/gullicube) - Tomas Rokicki による、大きな NxN キューブ向けの汎用ソルバーです。
 - [min2phase](https://github.com/cs0x7f/min2phase) - Kociemba の 2 フェーズアルゴリズムの最適化実装で、いくつかのタイマーやスクランブラーが利用しています。

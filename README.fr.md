@@ -86,6 +86,7 @@ La plupart des ressources liées sont en anglais.
 
 ## Bibliothèques logicielles
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - Bibliothèque TypeScript vérifiant si les états d’autocollants de cubes 2×2, 3×3 et 4×4 sont physiquement résolubles.
 - [cubing.js](https://js.cubing.net/cubing/) - Bibliothèque JavaScript pour la géométrie des casse-tête, la notation des algorithmes, les mélanges et le visuel `<twisty-player>`. Code source : [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Solveur général de Tomas Rokicki pour les grands cubes NxN.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Implémentation optimisée de l’algorithme en deux phases de Kociemba, utilisée par plusieurs chronomètres et mélangeurs.

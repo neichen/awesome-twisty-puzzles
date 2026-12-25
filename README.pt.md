@@ -86,6 +86,7 @@ A maioria dos recursos vinculados está em inglês.
 
 ## Bibliotecas de software
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - Biblioteca TypeScript que verifica se estados de adesivos de cubos 2×2, 3×3 e 4×4 são fisicamente solucionáveis.
 - [cubing.js](https://js.cubing.net/cubing/) - Biblioteca JavaScript para geometria de puzzles, notação de algoritmos, embaralhamentos e o visualizador `<twisty-player>`. Código-fonte: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Resolvedor geral de Tomas Rokicki para cubos NxN grandes.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Implementação otimizada do algoritmo de duas fases de Kociemba, usada por vários cronômetros e embaralhadores.

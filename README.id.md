@@ -86,6 +86,7 @@ Sebagian besar sumber yang ditautkan berbahasa Inggris.
 
 ## Pustaka perangkat lunak
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - Pustaka TypeScript untuk memeriksa apakah kondisi stiker kubus 2×2, 3×3, dan 4×4 dapat diselesaikan secara fisik.
 - [cubing.js](https://js.cubing.net/cubing/) - Pustaka JavaScript untuk geometri teka-teki, notasi algoritma, scramble, dan penampil `<twisty-player>`. Sumber: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Pemecah umum karya Tomas Rokicki untuk kubus NxN yang besar.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Implementasi teroptimasi dari algoritma dua fase Kociemba, dipakai oleh beberapa timer dan pengacak.

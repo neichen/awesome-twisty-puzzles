@@ -86,6 +86,7 @@ Die meisten verlinkten Ressourcen sind auf Englisch.
 
 ## Softwarebibliotheken
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - TypeScript-Bibliothek zur Prüfung, ob Sticker-Zustände von 2×2-, 3×3- und 4×4-Würfeln physikalisch lösbar sind.
 - [cubing.js](https://js.cubing.net/cubing/) - JavaScript-Bibliothek für Puzzle-Geometrie, Algorithmusnotation, Scrambles und den `<twisty-player>`-Betrachter. Quellcode: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Allgemeiner Löser von Tomas Rokicki für große NxN-Würfel.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Optimierte Umsetzung von Kociembas Zwei-Phasen-Algorithmus, genutzt von mehreren Timern und Scramblern.

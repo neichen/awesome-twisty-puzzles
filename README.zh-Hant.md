@@ -86,6 +86,7 @@
 
 ## 軟體庫
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - 檢查 2×2、3×3 與 4×4 魔方貼紙狀態在物理上是否可復原的 TypeScript 函式庫。
 - [cubing.js](https://js.cubing.net/cubing/) - 用於謎題幾何、公式記號、打亂以及 `<twisty-player>` 檢視器的 JavaScript 函式庫。 原始碼：[cubing/cubing.js](https://github.com/cubing/cubing.js)。
 - [gullicube](https://github.com/rokicki/gullicube) - Tomas Rokicki 面向高階 NxN 魔術方塊的通用解題器。
 - [min2phase](https://github.com/cs0x7f/min2phase) - Kociemba 兩階段演算法的優化實作，被若干計時器和打亂程式使用。
