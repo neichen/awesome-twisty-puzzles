@@ -43,6 +43,7 @@ This list started from [awesome-rubiks-cube](https://github.com/nirajpandkar/awe
 - [How to Solve a Rubik's Cube (Part One)](https://www.youtube.com/watch?v=HsQIoPyfQzM) - Dan Brown's beginner video tutorial.
 - [J Perm](https://jperm.net/) - Speedcubing tutorials and algorithm sheets.
 - [Petrus method (wiki)](https://www.speedsolving.com/wiki/index.php/Petrus_Method) - Speedsolving Wiki article on the Petrus method.
+- [Pure Cube](https://rubik33.xyz) - Free interactive 3D tutorial that teaches the whole 3x3 cube with only 4 formulas, in 5 languages.
 - [Roux method (wiki)](https://www.speedsolving.com/wiki/index.php/Roux_Method) - Speedsolving Wiki article on the Roux method.
 - [Rubik's 3×3 Solve Guide](https://rubiks.com/solve-guide) - Official beginner solution guide for the 3×3 cube.
 - [Ruwix](https://ruwix.com/) - Reference site for puzzle notation, types, and solution methods.
