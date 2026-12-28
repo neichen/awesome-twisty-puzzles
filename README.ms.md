@@ -86,6 +86,7 @@ Kebanyakan sumber yang dipautkan berbahasa Inggeris.
 
 ## Pustaka perisian
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - Perpustakaan TypeScript yang menyemak sama ada keadaan pelekat kiub 2×2, 3×3, dan 4×4 boleh diselesaikan secara fizikal.
 - [cubing.js](https://js.cubing.net/cubing/) - Pustaka JavaScript untuk geometri teka-teki, notasi algoritma, kocakan dan pemapar `<twisty-player>`. Sumber: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Penyelesai umum karya Tomas Rokicki untuk kiub NxN yang besar.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Pelaksanaan teroptimum algoritma dua fasa Kociemba, digunakan oleh beberapa pemasa dan pengocak.

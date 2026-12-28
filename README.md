@@ -84,6 +84,7 @@ This list started from [awesome-rubiks-cube](https://github.com/nirajpandkar/awe
 
 ## Software Libraries
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - TypeScript library that checks whether 2×2, 3×3, and 4×4 cube sticker states are physically solvable.
 - [cubing.js](https://js.cubing.net/cubing/) - JavaScript library for puzzle geometry, algorithm notation, scrambling, and the `<twisty-player>` viewer. Source: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Tomas Rokicki's general solver for large NxN cubes.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Optimized implementation of Kociemba's two-phase algorithm, used by several timers and scramblers.

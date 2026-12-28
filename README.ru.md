@@ -86,6 +86,7 @@
 
 ## Программные библиотеки
 
+- [cube-state-validator](https://github.com/cubeundo/cube-state-validator) - Библиотека TypeScript, проверяющая физическую разрешимость состояний наклеек кубов 2×2, 3×3 и 4×4.
 - [cubing.js](https://js.cubing.net/cubing/) - Библиотека JavaScript для геометрии головоломок, нотации алгоритмов, скрамблов и просмотрщика `<twisty-player>`. Исходный код: [cubing/cubing.js](https://github.com/cubing/cubing.js).
 - [gullicube](https://github.com/rokicki/gullicube) - Универсальный солвер Томаса Рокицки (Tomas Rokicki) для больших кубиков NxN.
 - [min2phase](https://github.com/cs0x7f/min2phase) - Оптимизированная реализация двухфазного алгоритма Коцембы, которую используют несколько таймеров и генераторов скрамблов.
