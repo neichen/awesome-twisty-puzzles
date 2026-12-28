@@ -68,6 +68,7 @@
 - [CubingTime](https://cubingtime.com/timer) - コンテスト機能のあるオンラインのスピードキュービングタイマーです。
 - [qqTimer](https://qqtimer.net/) - キーボード操作の軽量なブラウザタイマーです。
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - 成績グラフ付きのオンラインキューブタイマーです。
+- [ZKT Timer](https://zktimer.app/) - アルゴリズムの練習機能、スマートキューブからの入力、ライブルームのあるブラウザタイマーです。
 
 ## ソルバー
 

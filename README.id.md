@@ -68,6 +68,7 @@ Sebagian besar sumber yang ditautkan berbahasa Inggris.
 - [CubingTime](https://cubingtime.com/timer) - Timer speedcubing daring dengan fitur kontes.
 - [qqTimer](https://qqtimer.net/) - Timer ringan di browser yang dioperasikan dengan papan ketik.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - Timer kubus daring dengan grafik performa.
+- [ZKT Timer](https://zktimer.app/) - Timer di browser dengan pelatih algoritma, masukan dari kubus pintar, dan ruang langsung.
 
 ## Pemecah
 

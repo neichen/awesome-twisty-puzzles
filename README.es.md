@@ -68,6 +68,7 @@ La mayoría de los recursos enlazados están en inglés.
 - [CubingTime](https://cubingtime.com/timer) - Cronómetro de speedcubing en línea con funciones de concurso.
 - [qqTimer](https://qqtimer.net/) - Cronómetro ligero en el navegador, controlado con el teclado.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - Cronómetro de cubos en línea con un gráfico de rendimiento.
+- [ZKT Timer](https://zktimer.app/) - Cronómetro en el navegador con entrenador de algoritmos, entrada desde cubos inteligentes y salas en vivo.
 
 ## Resolvedores
 

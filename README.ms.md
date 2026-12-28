@@ -68,6 +68,7 @@ Kebanyakan sumber yang dipautkan berbahasa Inggeris.
 - [CubingTime](https://cubingtime.com/timer) - Pemasa speedcubing dalam talian dengan ciri pertandingan.
 - [qqTimer](https://qqtimer.net/) - Pemasa ringan dalam pelayar yang dikendalikan dengan papan kekunci.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - Pemasa kiub dalam talian dengan graf prestasi.
+- [ZKT Timer](https://zktimer.app/) - Pemasa dalam pelayar dengan latihan algoritma, input daripada kiub pintar dan bilik langsung.
 
 ## Penyelesai
 

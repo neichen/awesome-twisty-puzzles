@@ -68,6 +68,7 @@
 - [CubingTime](https://cubingtime.com/timer) - Онлайн-таймер для спидкубинга с функциями для конкурсов.
 - [qqTimer](https://qqtimer.net/) - Лёгкий браузерный таймер с управлением с клавиатуры.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - Онлайн-таймер для кубика с графиком результатов.
+- [ZKT Timer](https://zktimer.app/) - Браузерный таймер с тренажёром алгоритмов, вводом с умного кубика и комнатами в реальном времени.
 
 ## Солверы
 

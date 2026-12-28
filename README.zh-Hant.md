@@ -68,6 +68,7 @@
 - [CubingTime](https://cubingtime.com/timer) - 帶比賽功能的線上速解計時器。
 - [qqTimer](https://qqtimer.net/) - 輕量、可用鍵盤操作的瀏覽器計時器。
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - 帶成績曲線的線上魔術方塊計時器。
+- [ZKT Timer](https://zktimer.app/) - 瀏覽器計時器，帶公式訓練、智能魔術方塊輸入和即時房間。
 
 ## 解題器
 

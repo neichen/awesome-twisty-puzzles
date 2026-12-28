@@ -68,6 +68,7 @@
 - [CubingTime](https://cubingtime.com/timer) - مؤقّت لحل المكعب بالسرعة عبر الإنترنت مع ميزات للمسابقات.
 - [qqTimer](https://qqtimer.net/) - مؤقّت خفيف في المتصفح يُشغَّل بلوحة المفاتيح.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - مؤقّت مكعب عبر الإنترنت مع رسم بياني للأداء.
+- [ZKT Timer](https://zktimer.app/) - مؤقّت في المتصفح مع أداة للتدرّب على الخوارزميات، وإدخال من المكعب الذكي، وغرف مباشرة.
 
 ## برامج الحل
 

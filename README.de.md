@@ -68,6 +68,7 @@ Die meisten verlinkten Ressourcen sind auf Englisch.
 - [CubingTime](https://cubingtime.com/timer) - Online-Speedcubing-Timer mit Wettbewerbsfunktionen.
 - [qqTimer](https://qqtimer.net/) - Leichtgewichtiger, tastaturgesteuerter Browser-Timer.
 - [Ruwix CubeTimer](https://ruwix.com/online-rubiks-stopwatch-timer/) - Online-Würfel-Timer mit Leistungsdiagramm.
+- [ZKT Timer](https://zktimer.app/) - Browser-Timer mit Algorithmus-Trainer, Smart-Cube-Eingabe und Live-Räumen.
 
 ## Löser
 
